@@ -263,7 +263,7 @@ a {
   line-height: 1.11;
   text-align: center;
   letter-spacing: 0.02em;
-  margin-bottom: 120px;
+  margin-bottom: 72px;
   margin-left: 0;
   margin-right: 0;
 }
@@ -304,14 +304,15 @@ a {
 .portfolio-content {
   padding: 32px 16px;
   text-align: left;
+  border-bottom: 1px solid #e7e9fc;
+  border-left: 1px solid #e7e9fc;
+  border-right: 1px solid #e7e9fc;
 }
 
 .portfolio-item {
   width: 360px;
   background: #fff;
-  border-bottom: 1px solid #e7e9fc;
-  border-left: 1px solid #e7e9fc;
-  border-right: 1px solid #e7e9fc;
+
   list-style: none;
   width: calc((100% - 24px * 2) / 3);
 }
@@ -343,7 +344,6 @@ a {
   font-size: 20px;
   line-height: 1.2;
   letter-spacing: 0.02em;
-  padding-top: 32px;
   padding-bottom: 8px;
 }
 
@@ -354,7 +354,6 @@ a {
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
-  padding-bottom: 32px;
 }
 
 /* footer */
